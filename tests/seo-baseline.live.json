@@ -1,0 +1,1096 @@
+{
+  "kind": "seo-live",
+  "production": "https://timedurationcalculator.cc",
+  "status": "PASS",
+  "observed_at": "2026-12-13T09:31:06.172Z",
+  "scope": "Verified core-field projection of actual production HTTP audit; title, description, H1 and schema fingerprint omitted; not Google indexing or exact deployment revision evidence.",
+  "provenance": {
+    "source_run": 49093028951,
+    "artifact_id": 16667032923,
+    "entry": "seo-live.json",
+    "source_sha256": "7fc86990139058dd3f2e85cc89ec62d45354c5a3e398278381eb527c7b624778",
+    "source_git_blob": "914d8982616d80bd3ceb53b77f88d397524307ac",
+    "workflow_checkout_commit": "20c46270da0c490aaaa9037d8033cb121787d48e",
+    "workflow_conclusion": "success"
+  },
+  "pages": [
+    {
+      "route": "/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/",
+      "canonical": [
+        "https://timedurationcalculator.cc/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 43
+    },
+    {
+      "route": "/about/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/about/",
+      "canonical": [
+        "https://timedurationcalculator.cc/about/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 10
+    },
+    {
+      "route": "/business-days-calculator/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/business-days-calculator/",
+      "canonical": [
+        "https://timedurationcalculator.cc/business-days-calculator/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 16
+    },
+    {
+      "route": "/contact/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/contact/",
+      "canonical": [
+        "https://timedurationcalculator.cc/contact/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 10
+    },
+    {
+      "route": "/countdown-to-date/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/countdown-to-date/",
+      "canonical": [
+        "https://timedurationcalculator.cc/countdown-to-date/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 13
+    },
+    {
+      "route": "/date-calculator/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/date-calculator/",
+      "canonical": [
+        "https://timedurationcalculator.cc/date-calculator/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 14
+    },
+    {
+      "route": "/holiday-countdown/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/holiday-countdown/",
+      "canonical": [
+        "https://timedurationcalculator.cc/holiday-countdown/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 12
+    },
+    {
+      "route": "/how-long-ago-was/2009/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-ago-was/2009/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-ago-was/2009/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 16
+    },
+    {
+      "route": "/how-long-ago-was/2013/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-ago-was/2013/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-ago-was/2013/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 16
+    },
+    {
+      "route": "/how-long-ago-was/2016/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-ago-was/2016/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-ago-was/2016/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 16
+    },
+    {
+      "route": "/how-long-ago-was/2017/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-ago-was/2017/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-ago-was/2017/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 16
+    },
+    {
+      "route": "/how-long-ago-was/2018/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-ago-was/2018/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-ago-was/2018/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 16
+    },
+    {
+      "route": "/how-long-ago-was/2019/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-ago-was/2019/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-ago-was/2019/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 16
+    },
+    {
+      "route": "/how-long-is/10-weeks/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/10-weeks/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/10-weeks/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 18
+    },
+    {
+      "route": "/how-long-is/100-hours/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/100-hours/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/100-hours/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 15
+    },
+    {
+      "route": "/how-long-is/100-minutes/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/100-minutes/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/100-minutes/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 18
+    },
+    {
+      "route": "/how-long-is/1000-hours/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/1000-hours/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/1000-hours/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 15
+    },
+    {
+      "route": "/how-long-is/1000-seconds/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/1000-seconds/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/1000-seconds/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 13
+    },
+    {
+      "route": "/how-long-is/10000-hours/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/10000-hours/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/10000-hours/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 15
+    },
+    {
+      "route": "/how-long-is/12-weeks/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/12-weeks/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/12-weeks/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 18
+    },
+    {
+      "route": "/how-long-is/120-minutes/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/120-minutes/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/120-minutes/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 18
+    },
+    {
+      "route": "/how-long-is/13-weeks/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/13-weeks/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/13-weeks/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 18
+    },
+    {
+      "route": "/how-long-is/150-minutes/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/150-minutes/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/150-minutes/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 18
+    },
+    {
+      "route": "/how-long-is/16-weeks/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/16-weeks/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/16-weeks/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 18
+    },
+    {
+      "route": "/how-long-is/18-months/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/18-months/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/18-months/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 16
+    },
+    {
+      "route": "/how-long-is/180-days/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/180-days/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/180-days/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 12
+    },
+    {
+      "route": "/how-long-is/180-minutes/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/180-minutes/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/180-minutes/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 18
+    },
+    {
+      "route": "/how-long-is/20-weeks/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/20-weeks/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/20-weeks/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 18
+    },
+    {
+      "route": "/how-long-is/26-weeks/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/26-weeks/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/26-weeks/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 18
+    },
+    {
+      "route": "/how-long-is/3-5-business-days/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/3-5-business-days/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/3-5-business-days/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 12
+    },
+    {
+      "route": "/how-long-is/3-business-days/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/3-business-days/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/3-business-days/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 12
+    },
+    {
+      "route": "/how-long-is/300-minutes/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/300-minutes/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/300-minutes/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 18
+    },
+    {
+      "route": "/how-long-is/300-seconds/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/300-seconds/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/300-seconds/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 13
+    },
+    {
+      "route": "/how-long-is/36-months/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/36-months/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/36-months/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 16
+    },
+    {
+      "route": "/how-long-is/48-hours/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/48-hours/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/48-hours/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 15
+    },
+    {
+      "route": "/how-long-is/5-business-days/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/5-business-days/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/5-business-days/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 12
+    },
+    {
+      "route": "/how-long-is/50-months/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/50-months/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/50-months/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 16
+    },
+    {
+      "route": "/how-long-is/52-weeks/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/52-weeks/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/52-weeks/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 18
+    },
+    {
+      "route": "/how-long-is/6-weeks/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/6-weeks/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/6-weeks/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 18
+    },
+    {
+      "route": "/how-long-is/60-minutes/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/60-minutes/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/60-minutes/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 18
+    },
+    {
+      "route": "/how-long-is/60-months/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/60-months/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/60-months/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 16
+    },
+    {
+      "route": "/how-long-is/72-hours/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/72-hours/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/72-hours/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 15
+    },
+    {
+      "route": "/how-long-is/72-months/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/72-months/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/72-months/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 16
+    },
+    {
+      "route": "/how-long-is/80-minutes/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/80-minutes/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/80-minutes/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 18
+    },
+    {
+      "route": "/how-long-is/84-months/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/84-months/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/84-months/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 16
+    },
+    {
+      "route": "/how-long-is/90-days/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/90-days/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/90-days/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 12
+    },
+    {
+      "route": "/how-long-is/90-minutes/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/90-minutes/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/90-minutes/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 18
+    },
+    {
+      "route": "/how-long-is/90-seconds/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/90-seconds/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/90-seconds/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 13
+    },
+    {
+      "route": "/how-long-is/a-century/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/a-century/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/a-century/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 11
+    },
+    {
+      "route": "/how-long-is/a-fortnight/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-is/a-fortnight/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-is/a-fortnight/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 11
+    },
+    {
+      "route": "/how-long-until/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-until/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-until/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 30
+    },
+    {
+      "route": "/how-long-until/1-30/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-until/1-30/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-until/1-30/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 19
+    },
+    {
+      "route": "/how-long-until/10-pm/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-until/10-pm/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-until/10-pm/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 18
+    },
+    {
+      "route": "/how-long-until/11-pm/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-until/11-pm/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-until/11-pm/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 19
+    },
+    {
+      "route": "/how-long-until/12-am/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-until/12-am/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-until/12-am/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 19
+    },
+    {
+      "route": "/how-long-until/12-pm/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-until/12-pm/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-until/12-pm/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 18
+    },
+    {
+      "route": "/how-long-until/2-30-pm/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-until/2-30-pm/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-until/2-30-pm/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 18
+    },
+    {
+      "route": "/how-long-until/2-pm/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-until/2-pm/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-until/2-pm/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 18
+    },
+    {
+      "route": "/how-long-until/3-30/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-until/3-30/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-until/3-30/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 19
+    },
+    {
+      "route": "/how-long-until/3-pm/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-until/3-pm/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-until/3-pm/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 18
+    },
+    {
+      "route": "/how-long-until/3/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-until/3/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-until/3/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 19
+    },
+    {
+      "route": "/how-long-until/4-pm/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-until/4-pm/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-until/4-pm/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 18
+    },
+    {
+      "route": "/how-long-until/4/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-until/4/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-until/4/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 19
+    },
+    {
+      "route": "/how-long-until/5-30-am/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-until/5-30-am/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-until/5-30-am/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 18
+    },
+    {
+      "route": "/how-long-until/5-pm/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-until/5-pm/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-until/5-pm/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 18
+    },
+    {
+      "route": "/how-long-until/6-pm/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-until/6-pm/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-until/6-pm/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 18
+    },
+    {
+      "route": "/how-long-until/7-pm/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-until/7-pm/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-until/7-pm/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 18
+    },
+    {
+      "route": "/how-long-until/8-pm/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-until/8-pm/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-until/8-pm/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 18
+    },
+    {
+      "route": "/how-long-until/halloween/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-until/halloween/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-until/halloween/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 13
+    },
+    {
+      "route": "/how-long-until/thanksgiving/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/how-long-until/thanksgiving/",
+      "canonical": [
+        "https://timedurationcalculator.cc/how-long-until/thanksgiving/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 13
+    },
+    {
+      "route": "/privacy/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/privacy/",
+      "canonical": [
+        "https://timedurationcalculator.cc/privacy/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 10
+    },
+    {
+      "route": "/terms/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/terms/",
+      "canonical": [
+        "https://timedurationcalculator.cc/terms/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 10
+    },
+    {
+      "route": "/time-calculator/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/time-calculator/",
+      "canonical": [
+        "https://timedurationcalculator.cc/time-calculator/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 13
+    },
+    {
+      "route": "/time-duration-calculator/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/time-duration-calculator/",
+      "canonical": [
+        "https://timedurationcalculator.cc/time-duration-calculator/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 13
+    },
+    {
+      "route": "/time-duration-converter/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/time-duration-converter/",
+      "canonical": [
+        "https://timedurationcalculator.cc/time-duration-converter/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 45
+    },
+    {
+      "route": "/time-zone-converter/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/time-zone-converter/",
+      "canonical": [
+        "https://timedurationcalculator.cc/time-zone-converter/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 13
+    },
+    {
+      "route": "/years-ago-calculator/",
+      "http_status": 200,
+      "final_url": "https://timedurationcalculator.cc/years-ago-calculator/",
+      "canonical": [
+        "https://timedurationcalculator.cc/years-ago-calculator/"
+      ],
+      "robots_meta": [
+        "index,follow"
+      ],
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 20
+    }
+  ]
+}
