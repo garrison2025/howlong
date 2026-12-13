@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {seoEvidence} from '../scripts/seo-live-evidence.mjs';
+const origin='https://example.org',report={origin,checkedAt:'2026-12-13',sitemap:{correct:true,status:200},pages:[{route:'/',status:200,finalUrl:origin+'/',canonical:origin+'/',robots:'index,follow',internalLinks:[],schemaCount:1,schemaHash:'x'}]};
+test('accepted matching origin and complete observations',()=>{assert.equal(seoEvidence(report,origin,[origin+'/'],true).status,'PASS');assert.equal(seoEvidence(report,'https://other.org',[origin+'/'],true).status,'PARTIAL');});
+test('header noindex and missing sitemap prevent accepted baseline',()=>{const r={...report,pages:[{...report.pages[0],robotsHeader:'noindex'}]};assert.equal(seoEvidence(r,origin,[origin+'/'],true).status,'PARTIAL');assert.equal(seoEvidence({...report,sitemap:{status:503,correct:false}},origin,[],false).pages[0].sitemap_listed,null);});
